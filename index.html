@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Riyaz Companion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Daily Riyaz Companion</h1>
+      <p>Tanpura + Tabla + Swarmandal for focused practice.</p>
+    </header>
+
+    <section class="card global-controls">
+      <h2>Session</h2>
+      <div class="grid two">
+        <label>
+          Base Pitch (Sa)
+          <select id="pitchSelect"></select>
+        </label>
+        <label>
+          Taal
+          <select id="taalSelect"></select>
+        </label>
+        <label>
+          Tempo (BPM)
+          <input id="tempo" type="range" min="30" max="240" value="80" />
+          <span id="tempoValue">80 BPM</span>
+        </label>
+        <button id="startStop" class="primary">Start Riyaz</button>
+      </div>
+      <div id="beatStrip" class="beat-strip" aria-live="polite"></div>
+    </section>
+
+    <section class="card instrument">
+      <h2>Tanpura</h2>
+      <div class="grid three">
+        <label>
+          Jod String
+          <select id="tanpuraJod">
+            <option value="P">Pancham (Pa)</option>
+            <option value="M">Shuddh Madhyam (Ma)</option>
+            <option value="m">Komal Madhyam (ma)</option>
+          </select>
+        </label>
+        <label>
+          Volume
+          <input id="tanpuraVolume" type="range" min="0" max="100" value="55" />
+          <span id="tanpuraVolumeValue">55%</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card instrument">
+      <h2>Tabla</h2>
+      <div class="grid three">
+        <label>
+          Volume
+          <input id="tablaVolume" type="range" min="0" max="100" value="70" />
+          <span id="tablaVolumeValue">70%</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card instrument">
+      <h2>Swarmandal</h2>
+      <div class="grid three">
+        <label>
+          Pattern
+          <select id="swarmandalPattern">
+            <option value="ascending">Ascending</option>
+            <option value="descending">Descending</option>
+            <option value="updown">Up + Down</option>
+          </select>
+        </label>
+        <label>
+          Volume
+          <input id="swarmandalVolume" type="range" min="0" max="100" value="40" />
+          <span id="swarmandalVolumeValue">40%</span>
+        </label>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
