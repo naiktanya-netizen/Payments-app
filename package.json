@@ -1,0 +1,9 @@
+{
+  "name": "daily-riyaz-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "./scripts/smoke-test.sh",
+    "test:smoke": "./scripts/smoke-test.sh 4173"
+  }
+}
